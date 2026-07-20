@@ -1,0 +1,27 @@
+{
+  "work_state": 2,
+  "detail": {
+    "work_group_id": 1,
+    "regulation_id": 1001,
+    "clock_date": "2025-12-29",
+    "clocked_in_at": "2025-12-29T09:00:00+09:00",
+    "start_clock_time": "2025-12-29T09:00:00+09:00",
+    "date_tag_values": [
+      {
+        "date_tag_id": 1,
+        "number_value": null,
+        "selected_item_code": "1"
+      },
+      {
+        "date_tag_id": 2,
+        "number_value": null,
+        "selected_item_code": "3"
+      },
+      {
+        "date_tag_id": 3,
+        "number_value": 500,
+        "selected_item_code": null
+      }
+    ]
+  }
+}

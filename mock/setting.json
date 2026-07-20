@@ -1,0 +1,94 @@
+{
+  "uuid": "2337c81c-ab9a-4da8-866b-f3ee39e9c574",
+  "lastMigration": 33,
+  "name": "Demo API",
+  "endpointPrefix": "api/v2/staff",
+  "latency": 0,
+  "port": 3000,
+  "hostname": "",
+  "folders": [
+    {
+      "uuid": "c6742cd7-cb1a-42fc-9ec1-8336c7e8bb93",
+      "name": "work_groups",
+      "children": []
+    }
+  ],
+  "routes": [
+    {
+      "uuid": "ded1a6af-521b-4b30-af91-c34c150f19b3",
+      "type": "http",
+      "documentation": "勤務グループ一覧取得",
+      "method": "get",
+      "endpoint": "work_groups",
+      "responses": [
+        {
+          "uuid": "93191378-037e-444c-ab02-6b6935c56ec9",
+          "body": "{}",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "一覧取得",
+          "headers": [],
+          "bodyType": "FILE",
+          "filePath": "./api/work_groups/list.json",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    }
+  ],
+  "rootChildren": [
+    {
+      "type": "folder",
+      "uuid": "c6742cd7-cb1a-42fc-9ec1-8336c7e8bb93"
+    },
+    {
+      "type": "route",
+      "uuid": "ded1a6af-521b-4b30-af91-c34c150f19b3"
+    }
+  ],
+  "proxyMode": false,
+  "proxyHost": "",
+  "proxyRemovePrefix": false,
+  "tlsOptions": {
+    "enabled": false,
+    "type": "CERT",
+    "pfxPath": "",
+    "certPath": "",
+    "keyPath": "",
+    "caPath": "",
+    "passphrase": ""
+  },
+  "cors": true,
+  "headers": [
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Access-Control-Allow-Origin",
+      "value": "*"
+    },
+    {
+      "key": "Access-Control-Allow-Methods",
+      "value": "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+    },
+    {
+      "key": "Access-Control-Allow-Headers",
+      "value": "Content-Type, Origin, Accept, Authorization, Content-Length, X-Requested-With"
+    }
+  ],
+  "proxyReqHeaders": [],
+  "proxyResHeaders": [],
+  "data": [],
+  "callbacks": []
+}
